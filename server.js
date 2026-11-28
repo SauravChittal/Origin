@@ -9,7 +9,6 @@ app.get('/', (req, res) => {
   const token = req.headers['token'];
   if (Number(token) !== toke) {
     res.set('tokenReq', toke);
-    // return res.status(403).json({ error: "Forbidden" });
     res.send("Forbidden");
   } else {
     res.send("Welcome to Test website");
